@@ -1,0 +1,23 @@
+[
+  {
+    "id": "int_rqo41f",
+    "userId": "usr_wla3a8",
+    "integrationId": "fb_live_50ox8n",
+    "authId": "auth_g3utwp",
+    "projectName": "Test Feedback",
+    "websiteUrl": "https://www.appframe.online",
+    "templateType": "star_rating",
+    "position": "bottom-right",
+    "primaryColor": "#4f46e5",
+    "buttonText": "Give Feedback",
+    "popupTitle": "How was your experience?",
+    "popupDescription": "Share your feedback with us.",
+    "allowName": true,
+    "allowUserId": true,
+    "allowExtraParam1": true,
+    "allowExtraParam2": true,
+    "status": "active",
+    "createdAt": "2026-05-11T06:04:15.173Z",
+    "updatedAt": "2026-05-11T06:04:15.173Z"
+  }
+]
